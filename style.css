@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial,sans-serif;
+}
+.card{
+    background-color: white;
+    padding: 40px;
+    border-radius: 16px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+.skills{
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin: 16px 0;
+}
+.skills span{
+    background-color: #e8f4fd;
+    color: #2196f3;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.btn{
+    display: inline-block;
+    background-color: #24292e;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+
+
